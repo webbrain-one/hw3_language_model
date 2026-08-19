@@ -1,3 +1,5 @@
+
+
 ## 作业三：循环神经网络
 
 by Charles
@@ -103,7 +105,7 @@ modules.py中还包含了LayerNormGRUCellTest()和LayerNormGRUTest()两个测试
 
 ### 测试命令
 
-由作业所提供的train.txt生成的word to id词典已保存为./data/pta/word\_id.pkl。当测试用txt文档所用的单词没有超出词典范围时，可进入hw3\_language\_model 文件夹，通过以下命令计算测试集的pp：
+由作业所提供的train.txt生成的word to id词典已保存为./data/ptb/word\_id.pkl。当测试用txt文档所用的单词没有超出词典范围时，可进入hw3\_language\_model 文件夹，通过以下命令计算测试集的pp：
 
 python main.py --mode test --cuda --gpu\_id 0 --test\_file /path/to/test/file
 
